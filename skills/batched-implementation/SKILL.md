@@ -69,7 +69,7 @@ Before dispatching a batch, note the current `HEAD` (`git rev-parse HEAD`). Afte
 
 ## Serial by default; parallel only when file-disjoint
 
-Run implementers **serially**; the one exception is batches that are genuinely file-disjoint (no shared files or state), which may fan out — but the gating test and conflict-check-on-return belong to **compound-v:dispatching-parallel-agents**, so defer to it and run serially when unsure.
+Run implementers **serially**; the one exception is batches that are genuinely file-disjoint (no shared files or state), which may fan out — but the gating test and conflict-check-on-return belong to **compound-v:dispatching-parallel-agents**: invoke it with the Skill tool before the first fan-out, and run serially when unsure.
 
 ## Continuous execution
 

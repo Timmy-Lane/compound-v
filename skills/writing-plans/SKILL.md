@@ -21,9 +21,9 @@ A plan is where most of the quality is decided, and it exists because a decision
 
 The leverage runs uphill: a bad line of code is one bad line, a bad plan decision is hundreds, a bad piece of *research* — misunderstanding where data flows or where the change belongs — is thousands. So **Research → Plan → Implement**, spending most at the top.
 
-**Research first.** Read the code the change touches; don't assume. **While planning, the only file you write is the plan** — a planner that "just fixes" something it read leaves the plan describing a codebase that no longer exists. Name real files and line ranges so the implementer doesn't re-discover the codebase, and the existing functions and helpers the change should reuse, with their paths. A change that repeats one pattern across many files gets the pattern once and a few representative paths, not every file and line.
+**Research first.** Read the code the change touches; don't assume. When the plan builds on a stack, service or surface this repo has never touched, invoke **compound-v:gathering-context** with the Skill tool before the first task is written. **While planning, the only file you write is the plan** — a planner that "just fixes" something it read leaves the plan describing a codebase that no longer exists. Name real files and line ranges so the implementer doesn't re-discover the codebase, and the existing functions and helpers the change should reuse, with their paths. A change that repeats one pattern across many files gets the pattern once and a few representative paths, not every file and line.
 
-**Search the pattern first when it's unfamiliar.** For a non-trivial, unfamiliar, or security-sensitive pattern, or a library/API choice, use `compound-v:searching-patterns` to pull the canonical pattern *and* its anti-pattern, and put both in the plan. Skip it for code you know cold.
+**Search the pattern first when it's unfamiliar.** For a non-trivial, unfamiliar, or security-sensitive pattern, or a library/API choice, invoke **compound-v:searching-patterns** with the Skill tool to pull the canonical pattern *and* its anti-pattern, and put both in the plan. Skip it for code you know cold.
 
 ## Order tasks by risk, not by comfort
 

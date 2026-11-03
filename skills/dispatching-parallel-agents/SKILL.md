@@ -1,7 +1,7 @@
 ---
 name: dispatching-parallel-agents
 description: >-
-  Fan work out to sub-agents only when pieces are file-disjoint with no shared state; use when deciding whether to parallelize.
+  Decide whether work can fan out to sub-agents — only file-disjoint pieces with no shared state — and how to brief and merge them. Use for «го всё что можно параллельно», «раскидай на сабагентов», several independent tasks, multi-file edits, parallel research.
 ---
 
 # Dispatching Parallel Agents
