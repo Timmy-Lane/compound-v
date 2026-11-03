@@ -1,7 +1,7 @@
 ---
 name: simplest-thing-that-works
 description: >-
-  Pick the least machinery a goal needs — a rule, a SQL query, one model call, a workflow, or an agent — capping the machinery, not the goal. Use for «не хочу оверинжинирить», «нужен ли тут агент», «хватит скрипта или правила?», «нужен ли тут вообще AI». NOT re-explaining an answer more simply (explain-simply).
+  Pick the least machinery a goal needs — a rule, a SQL query, one model call, a workflow, or an agent — capping the machinery, not the goal. Use for «не хочу оверинжинирить», «нужен ли тут агент», «хватит скрипта или правила?», «нужен ли тут вообще AI». NOT re-explaining an answer more simply (explain-simply), NOT how to build the agent once one is needed (compound-v:designing-agents).
 ---
 
 # Simplest Thing That Works
