@@ -25,7 +25,7 @@ The gate's strongest form is a **capability lock**, not a politeness rule. Stay 
 
 ## The flow
 
-1. **Read the context first.** Look at the existing code, docs, and recent commits before asking anything. Half your questions answer themselves, and your proposals will fit what's already there instead of fighting it.
+1. **Read the context first.** Look at the existing code, docs, and recent commits before asking anything. Half your questions answer themselves, and your proposals will fit what's already there instead of fighting it. Then, in an existing codebase, **say back what you learned before the first question** — the parts this change touches and how they work, in three to five lines — so the user corrects a misreading at minute one instead of meeting it in the design at minute thirty. Skip it on an empty repo.
 
    **Then run the depth pass, before the intake round.** Write four answers for this task: what a top professional in this field would do here that nobody asked for; the rawest material they would start from instead of what has already been digested; the specific methods and tools they would use; and what, other than you or the user, would show the result is right. The answers seed the intake and the approaches; nothing here is asked. The pass asks for a deeper version of the task, not a bigger one, so an extra it surfaces that nobody asked for becomes one boundaries question in step 3's intake (in or out?), and goes through step 2 only when it is a separate subsystem. Adapted from Felix Rieseberg's depth prompt (2026-10-13): in two blind three-way runs on real tasks (2026-10-16), briefs built this way carried twice the unique, repo-verified items of a bare brief (12 vs 6).
 
@@ -43,7 +43,10 @@ The gate's strongest form is a **capability lock**, not a politeness rule. Stay 
    intake approved decisions, not this write-up. Hand it to **compound-v:recheck** in artifact mode
    and ask for two things only: gaps (a requirement with no design decision behind it) and
    contradictions (two sections that cannot both be true). It sees the design and the ask, never this
-   conversation. The trap: a reviewer asked "is this the right design?" manufactures alternatives,
+   conversation, and it says back what the design proposes before it lists anything: read that
+   paraphrase against the intake's **Decisions** before you read a single finding — where a stranger
+   reads the design differently, the written design is what is wrong, and that is the one comparison
+   only you can make. The trap: a reviewer asked "is this the right design?" manufactures alternatives,
    and the person, not the reviewer, owns the key engineering decisions.
 
 A committed spec file is the default for anything you'll build over more than a sitting; for a small in-session feature, the design in the conversation and its **Decisions** are enough. Don't manufacture ceremony the task doesn't need.
